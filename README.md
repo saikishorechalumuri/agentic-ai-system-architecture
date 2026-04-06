@@ -1060,7 +1060,5 @@ That is the real foundation.
 
 ---
 
-# 14. FINAL ONE-LINE SUMMARY
 
-> Modern AI systems are not just models.
 
